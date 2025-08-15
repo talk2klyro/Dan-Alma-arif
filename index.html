@@ -1,0 +1,454 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dan Alma'arif – RCHP | Personal Page</title>
+  <meta name="description" content="Personal portfolio for Dan Alma'arif (RCHP) – Community Health Extension Worker student at Alma'arif College of Nursing, Midwifery & Health Sciences."/>
+  <style>
+    :root{
+      --bg: #0b1020;
+      --surface: #121936;
+      --muted-surface:#0f1530;
+      --text: #e8ecff;
+      --text-dim: #b6c0ff;
+      --accent: #7aa2ff;
+      --accent-2:#a1ffe0;
+      --card: #141b3f;
+      --ok: #8affb6;
+      --warn: #ffd88a;
+      --ring: rgba(122,162,255,.22);
+      --ring-strong: rgba(122,162,255,.45);
+      --shadow: 0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.04);
+      --radius: 20px;
+    }
+    html,body{height:100%}
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text); background: radial-gradient(1200px 800px at 10% -10%, #172152 0%, transparent 60%),
+               radial-gradient(900px 600px at 110% 10%, #0a6 0%, transparent 50%),
+               linear-gradient(180deg, #0a0f24 0%, #0b1020 100%);
+    }
+    a{color:inherit}
+    .container{max-width:1100px; margin:0 auto; padding:28px}
+    header.hero{display:grid; grid-template-columns: 140px 1fr; gap:24px; align-items:center; background:linear-gradient(180deg, rgba(20,27,63,.7), rgba(20,27,63,.3)); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    @media (max-width:700px){ header.hero{grid-template-columns: 1fr; text-align:center}}/* Avatar with breathing halo */
+.avatar-wrap{position:relative; width:140px; height:140px; margin:auto}
+.halo{position:absolute; inset:0; filter:blur(1px)}
+.badge{position:absolute; right:-6px; bottom:-6px; background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#001; padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px; box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.name{font-size:clamp(24px,4vw,40px); margin:0}
+.subtitle{margin:.25rem 0 1rem; color:var(--text-dim)}
+.chips{display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-start}
+.chip{font-size:12px; padding:8px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.07); background:rgba(255,255,255,.03)}
+
+.actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+.btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border-radius:14px; border:1px solid rgba(255,255,255,.08); background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); text-decoration:none; font-weight:700; box-shadow:var(--shadow); transition:transform .06s ease, box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+
+.grid{display:grid; grid-template-columns: repeat(12, 1fr); gap:18px; margin-top:22px}
+.card{grid-column: span 12; background:linear-gradient(180deg, rgba(20,27,63,.8), rgba(20,27,63,.5)); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); box-shadow:var(--shadow)}
+.card .hd{padding:18px 20px; border-bottom:1px solid rgba(255,255,255,.06); display:flex; align-items:center; justify-content:space-between}
+.card .hd h2{margin:0; font-size:18px}
+.card .bd{padding:18px 20px}
+@media (min-width:800px){
+  .span-4{grid-column: span 4}
+  .span-6{grid-column: span 6}
+  .span-8{grid-column: span 8}
+  .span-12{grid-column: span 12}
+}
+
+.list{display:grid; gap:14px}
+.item{padding:14px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.06); border-radius:14px}
+.item strong{display:block}
+.row{display:flex; gap:14px; flex-wrap:wrap}
+.pill{padding:6px 10px; border-radius:999px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.06); font-size:12px}
+
+.footer{opacity:.8; font-size:13px; padding:30px 10px; text-align:center}
+.brand{font-weight:800; letter-spacing: .6px;}
+
+/* print */
+@media print{
+  body{background:#fff; color:#000}
+  header.hero, .card{box-shadow:none; border:1px solid #e5e7eb; background:#fff}
+  .btn{display:none}
+}
+
+/* SVG breathing */
+@keyframes breathe {
+  0% { transform: scale(0.98); opacity: .8; }
+  50% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(0.98); opacity: .8; }
+}
+@keyframes ripple {
+  0% { transform: scale(1); opacity: .35; }
+  70% { transform: scale(1.4); opacity: 0; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="avatar-wrap" aria-hidden="true">
+        <!-- Halo animation -->
+        <svg class="halo" width="140" height="140" viewBox="0 0 140 140">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#7aa2ff" stop-opacity=".9"/>
+              <stop offset="60%" stop-color="#7aa2ff" stop-opacity=".25"/>
+              <stop offset="100%" stop-color="#7aa2ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="70" cy="70" r="55" fill="url(#glow)" style="animation:breathe 5s ease-in-out infinite"/>
+          <circle cx="70" cy="70" r="60" fill="none" stroke="var(--ring-strong)" stroke-width="2" style="animation:ripple 4.5s ease-out infinite"/>
+        </svg>
+        <!-- Avatar -->
+        <svg width="140" height="140" viewBox="0 0 140 140" style="position:absolute; inset:0">
+          <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a1ffe0"/>
+              <stop offset="100%" stop-color="#7aa2ff"/>
+            </linearGradient>
+          </defs>
+          <circle cx="70" cy="70" r="66" fill="url(#grad)"/>
+          <circle cx="70" cy="70" r="62" fill="var(--surface)"/>
+          <!-- abstract person icon -->
+          <circle cx="70" cy="55" r="18" fill="#b8c7ff"/>
+          <path d="M35 110c8-18 23-28 35-28s27 10 35 28" fill="#b8c7ff"/>
+          <text x="70" y="125" text-anchor="middle" font-size="16" font-weight="700" fill="#e8ecff">DA</text>
+        </svg>
+        <div class="badge" title="Registered Community Health Practitioner">RCHP</div>
+      </div>
+      <div>
+        <h1 class="name">Dan Alma'arif</h1>
+        <p class="subtitle">Community Health Extension Worker (CHEW) — Alma'arif College of Nursing, Midwifery & Health Sciences • Expected Graduation: <strong>30 Aug 2025</strong></p>
+        <div class="chips" role="list" aria-label="quick facts">
+          <span class="chip">Nigeria</span>
+          <span class="chip">Primary Health Care</span>
+          <span class="chip">Maternal & Child Health</span>
+          <span class="chip">Community Outreach</span>
+        </div>
+        <div class="actions" role="group" aria-label="contact actions">
+          <!-- Email button (mock address; replace as needed) -->
+          <a class="btn" href="mailto:dan.almaarif@example.com?subject=Hello%20Dan" aria-label="Email Dan">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2"/></svg>
+            Email
+          </a>
+          <!-- WhatsApp button using provided number -->
+          <a class="btn" href="https://wa.me/2347042258231?text=Hello%20Dan" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="2"/><path d="M7 19l1.5-4.5" stroke="currentColor" stroke-width="2"/><path d="M8 10c1.5 3 4 5 7 6" stroke="currentColor" stroke-width="2"/></svg>
+            WhatsApp
+          </a>
+          <!-- Download as PDF (prints the page) -->
+          <button class="btn" onclick="window.print()" aria-label="Print or save as PDF">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9V3h12v6" stroke="currentColor" stroke-width="2"/><path d="M6 17h12v4H6z" stroke="currentColor" stroke-width="2"/><path d="M4 13h16" stroke="currentColor" stroke-width="2"/></svg>
+            Save as PDF
+          </button>
+        </div>
+      </div>
+    </header><main class="grid" id="content">
+  <!-- Profile & Bio -->
+  <section class="card span-8" aria-labelledby="bio-h">
+    <div class="hd"><h2 id="bio-h">Profile & Bio</h2></div>
+    <div class="bd">
+      <p><strong>Short Bio:</strong> I’m a compassionate Community Health trainee focused on preventive care and health education in underserved communities. I enjoy translating clinical knowledge into practical guidance families can use every day. My approach blends evidence-based practice with cultural sensitivity and empathy.</p>
+      <p><strong>Career Goals:</strong> In the next 2–3 years, I aim to qualify as an RCHP and join a primary health centre with a focus on maternal and child health. Long‑term, I plan to lead community outreach programs that reduce preventable illnesses through education, early detection, and vaccination campaigns.</p>
+    </div>
+  </section>
+
+  <!-- Quick Details -->
+  <aside class="card span-4" aria-labelledby="details-h">
+    <div class="hd"><h2 id="details-h">Quick Details</h2></div>
+    <div class="bd list">
+      <div class="item"><strong>Program</strong> Community Health Extension Workers (CHEW)</div>
+      <div class="item"><strong>School</strong> Alma'arif College of Nursing, Midwifery & Health Sciences</div>
+      <div class="item"><strong>Professional Title</strong> Registered Community Health Practitioner (RCHP)</div>
+      <div class="item"><strong>Graduation</strong> 30 August 2025</div>
+      <div class="item"><strong>Location</strong> Maiduguri, Nigeria (open to relocate)</div>
+    </div>
+  </aside>
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dan Alma'arif – RCHP | Personal Page</title>
+  <meta name="description" content="Personal portfolio for Dan Alma'arif (RCHP) – Community Health Extension Worker student at Alma'arif College of Nursing, Midwifery & Health Sciences."/>
+  <style>
+    :root{
+      --bg: #0b1020;
+      --surface: #121936;
+      --muted-surface:#0f1530;
+      --text: #e8ecff;
+      --text-dim: #b6c0ff;
+      --accent: #7aa2ff;
+      --accent-2:#a1ffe0;
+      --card: #141b3f;
+      --ok: #8affb6;
+      --warn: #ffd88a;
+      --ring: rgba(122,162,255,.22);
+      --ring-strong: rgba(122,162,255,.45);
+      --shadow: 0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.04);
+      --radius: 20px;
+    }
+    html,body{height:100%}
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text); background: radial-gradient(1200px 800px at 10% -10%, #172152 0%, transparent 60%),
+               radial-gradient(900px 600px at 110% 10%, #0a6 0%, transparent 50%),
+               linear-gradient(180deg, #0a0f24 0%, #0b1020 100%);
+    }
+    a{color:inherit}
+    .container{max-width:1100px; margin:0 auto; padding:28px}
+    header.hero{display:grid; grid-template-columns: 140px 1fr; gap:24px; align-items:center; background:linear-gradient(180deg, rgba(20,27,63,.7), rgba(20,27,63,.3)); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    @media (max-width:700px){ header.hero{grid-template-columns: 1fr; text-align:center}}/* Avatar with breathing halo */
+.avatar-wrap{position:relative; width:140px; height:140px; margin:auto}
+.halo{position:absolute; inset:0; filter:blur(1px)}
+.badge{position:absolute; right:-6px; bottom:-6px; background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#001; padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px; box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.name{font-size:clamp(24px,4vw,40px); margin:0}
+.subtitle{margin:.25rem 0 1rem; color:var(--text-dim)}
+.chips{display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-start}
+.chip{font-size:12px; padding:8px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.07); background:rgba(255,255,255,.03)}
+
+.actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+.btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border-radius:14px; border:1px solid rgba(255,255,255,.08); background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); text-decoration:none; font-weight:700; box-shadow:var(--shadow); transition:transform .06s ease, box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+
+.grid{display:grid; grid-template-columns: repeat(12, 1fr); gap:18px; margin-top:22px}
+.card{grid-column: span 12; background:linear-gradient(180deg, rgba(20,27,63,.8), rgba(20,27,63,.5)); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); box-shadow:var(--shadow)}
+.card .hd{padding:18px 20px; border-bottom:1px solid rgba(255,255,255,.06); display:flex; align-items:center; justify-content:space-between}
+.card .hd h2{margin:0; font-size:18px}
+.card .bd{padding:18px 20px}
+@media (min-width:800px){
+  .span-4{grid-column: span 4}
+  .span-6{grid-column: span 6}
+  .span-8{grid-column: span 8}
+  .span-12{grid-column: span 12}
+}
+
+.list{display:grid; gap:14px}
+.item{padding:14px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.06); border-radius:14px}
+.item strong{display:block}
+.row{display:flex; gap:14px; flex-wrap:wrap}
+.pill{padding:6px 10px; border-radius:999px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.06); font-size:12px}
+
+.footer{opacity:.8; font-size:13px; padding:30px 10px; text-align:center}
+.brand{font-weight:800; letter-spacing: .6px;}
+
+/* print */
+@media print{
+  body{background:#fff; color:#000}
+  header.hero, .card{box-shadow:none; border:1px solid #e5e7eb; background:#fff}
+  .btn{display:none}
+}
+
+/* SVG breathing */
+@keyframes breathe {
+  0% { transform: scale(0.98); opacity: .8; }
+  50% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(0.98); opacity: .8; }
+}
+@keyframes ripple {
+  0% { transform: scale(1); opacity: .35; }
+  70% { transform: scale(1.4); opacity: 0; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="avatar-wrap" aria-hidden="true">
+        <!-- Halo animation -->
+        <svg class="halo" width="140" height="140" viewBox="0 0 140 140">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#7aa2ff" stop-opacity=".9"/>
+              <stop offset="60%" stop-color="#7aa2ff" stop-opacity=".25"/>
+              <stop offset="100%" stop-color="#7aa2ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="70" cy="70" r="55" fill="url(#glow)" style="animation:breathe 5s ease-in-out infinite"/>
+          <circle cx="70" cy="70" r="60" fill="none" stroke="var(--ring-strong)" stroke-width="2" style="animation:ripple 4.5s ease-out infinite"/>
+        </svg>
+        <!-- Avatar -->
+        <svg width="140" height="140" viewBox="0 0 140 140" style="position:absolute; inset:0">
+          <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a1ffe0"/>
+              <stop offset="100%" stop-color="#7aa2ff"/>
+            </linearGradient>
+          </defs>
+          <circle cx="70" cy="70" r="66" fill="url(#grad)"/>
+          <circle cx="70" cy="70" r="62" fill="var(--surface)"/>
+          <!-- abstract person icon -->
+          <circle cx="70" cy="55" r="18" fill="#b8c7ff"/>
+          <path d="M35 110c8-18 23-28 35-28s27 10 35 28" fill="#b8c7ff"/>
+          <text x="70" y="125" text-anchor="middle" font-size="16" font-weight="700" fill="#e8ecff">DA</text>
+        </svg>
+        <div class="badge" title="Registered Community Health Practitioner">RCHP</div>
+      </div>
+      <div>
+        <h1 class="name">Dan Alma'arif</h1>
+        <p class="subtitle">Community Health Extension Worker (CHEW) — Alma'arif College of Nursing, Midwifery & Health Sciences • Expected Graduation: <strong>30 Aug 2025</strong></p>
+        <div class="chips" role="list" aria-label="quick facts">
+          <span class="chip">Nigeria</span>
+          <span class="chip">Primary Health Care</span>
+          <span class="chip">Maternal & Child Health</span>
+          <span class="chip">Community Outreach</span>
+        </div>
+        <div class="actions" role="group" aria-label="contact actions">
+          <!-- Email button (mock address; replace as needed) -->
+          <a class="btn" href="mailto:dan.almaarif@example.com?subject=Hello%20Dan" aria-label="Email Dan">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2"/></svg>
+            Email
+          </a>
+          <!-- WhatsApp button using provided number -->
+          <a class="btn" href="https://wa.me/2347042258231?text=Hello%20Dan" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke="currentColor" stroke-width="2"/><path d="M7 19l1.5-4.5" stroke="currentColor" stroke-width="2"/><path d="M8 10c1.5 3 4 5 7 6" stroke="currentColor" stroke-width="2"/></svg>
+            WhatsApp
+          </a>
+          <!-- Download as PDF (prints the page) -->
+          <button class="btn" onclick="window.print()" aria-label="Print or save as PDF">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9V3h12v6" stroke="currentColor" stroke-width="2"/><path d="M6 17h12v4H6z" stroke="currentColor" stroke-width="2"/><path d="M4 13h16" stroke="currentColor" stroke-width="2"/></svg>
+            Save as PDF
+          </button>
+        </div>
+      </div>
+    </header><main class="grid" id="content">
+  <!-- Profile & Bio -->
+  <section class="card span-8" aria-labelledby="bio-h">
+    <div class="hd"><h2 id="bio-h">Profile & Bio</h2></div>
+    <div class="bd">
+      <p><strong>Short Bio:</strong> I’m a compassionate Community Health trainee focused on preventive care and health education in underserved communities. I enjoy translating clinical knowledge into practical guidance families can use every day. My approach blends evidence-based practice with cultural sensitivity and empathy.</p>
+      <p><strong>Career Goals:</strong> In the next 2–3 years, I aim to qualify as an RCHP and join a primary health centre with a focus on maternal and child health. Long‑term, I plan to lead community outreach programs that reduce preventable illnesses through education, early detection, and vaccination campaigns.</p>
+    </div>
+  </section>
+
+  <!-- Quick Details -->
+  <aside class="card span-4" aria-labelledby="details-h">
+    <div class="hd"><h2 id="details-h">Quick Details</h2></div>
+    <div class="bd list">
+      <div class="item"><strong>Program</strong> Community Health Extension Workers (CHEW)</div>
+      <div class="item"><strong>School</strong> Alma'arif College of Nursing, Midwifery & Health Sciences</div>
+      <div class="item"><strong>Professional Title</strong> Registered Community Health Practitioner (RCHP)</div>
+      <div class="item"><strong>Graduation</strong> 30 August 2025</div>
+      <div class="item"><strong>Location</strong> Maiduguri, Nigeria (open to relocate)</div>
+    </div>
+  </aside>
+
+  <!-- Academic Achievements -->
+  <section class="card span-12" aria-labelledby="acad-h">
+    <div class="hd"><h2 id="acad-h">Academic Achievements</h2></div>
+    <div class="bd list">
+      <div class="item">
+        <strong>CHEW Diploma (In View)</strong>
+        <div class="row">
+          <span class="pill">Alma'arif College</span>
+          <span class="pill">2023–2025</span>
+          <span class="pill">GPA: 4.45/5.00 (mock)</span>
+        </div>
+        <p>Core modules: Primary Health Care, Disease Prevention, Health Promotion, Maternal & Child Health, Community Diagnosis.</p>
+      </div>
+      <div class="item">
+        <strong>Certificate – Basic Life Support (BLS)</strong>
+        <div class="row">
+          <span class="pill">Red Cross (mock)</span>
+          <span class="pill">Issued: Apr 2024</span>
+        </div>
+        <p>CPR/AED for adults and pediatrics; airway management and recovery positions.</p>
+      </div>
+      <div class="item">
+        <strong>Certificate – First Aid & Infection Prevention</strong>
+        <div class="row">
+          <span class="pill">MOH eLearning (mock)</span>
+          <span class="pill">Issued: Nov 2023</span>
+        </div>
+        <p>Bleeding control, wound care, hand hygiene, PPE, and safe sharps disposal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="card span-8" aria-labelledby="portfolio-h">
+    <div class="hd"><h2 id="portfolio-h">Portfolio & Experience</h2></div>
+    <div class="bd list">
+      <div class="item">
+        <strong>Research Project — "Community Vaccination Uptake in Jere LGA"</strong>
+        <div class="row">
+          <span class="pill">Lead Student Researcher</span>
+          <span class="pill">Feb–May 2025 (mock)</span>
+        </div>
+        <p>Designed and executed a cross‑sectional survey (n=220) to identify barriers to routine immunization. Findings informed an outreach plan that improved clinic attendance (mock +18%).</p>
+      </div>
+      <div class="item">
+        <strong>Practical — Maternal & Child Health Rotation</strong>
+        <div class="row">
+          <span class="pill">PHC Fezzan (mock)</span>
+          <span class="pill">Oct–Dec 2024</span>
+        </div>
+        <p>Assisted with antenatal clinics, growth monitoring, and health talks. Facilitated 20+ group sessions on breastfeeding and ORS preparation.</p>
+      </div>
+      <div class="item">
+        <strong>Volunteer — Community Health Outreach</strong>
+        <div class="row">
+          <span class="pill">Role: Health Educator</span>
+          <span class="pill">NGO: Safer Families (mock)</span>
+          <span class="pill">Aug 2024</span>
+        </div>
+        <p>Door‑to‑door health education on malaria prevention and net use; distributed IEC materials; supported RDT screening events.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Skills -->
+  <aside class="card span-4" aria-labelledby="skills-h">
+    <div class="hd"><h2 id="skills-h">Certifications & Skills</h2></div>
+    <div class="bd list">
+      <div class="item"><strong>Certifications</strong>
+        <ul>
+          <li>BLS (valid till 2026)</li>
+          <li>First Aid & Infection Prevention</li>
+          <li>HIPAA Awareness (mock)</li>
+        </ul>
+      </div>
+      <div class="item"><strong>Skills</strong>
+        <ul>
+          <li>Health Education & Counseling</li>
+          <li>Vital Signs & Triage</li>
+          <li>Immunization Support</li>
+          <li>Community Survey & Data Entry</li>
+          <li>Basic Wound Care</li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Contact & Availability -->
+  <section class="card span-12" aria-labelledby="contact-h">
+    <div class="hd"><h2 id="contact-h">Contact & Availability</h2></div>
+    <div class="bd">
+      <p>Available for internships, clinical postings, and community outreach collaborations. For a quick response, use the WhatsApp button above. Email works too if you prefer a formal conversation.</p>
+      <div class="row">
+        <span class="pill">Response time: &lt; 24h (mock)</span>
+        <span class="pill">Preferred: Weekdays</span>
+        <span class="pill">Remote/On‑site</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="brand">ILIMI HASKEN RAYUWA</div>
+  <div>© <span id="y"></span> Dan Alma'arif • Designed by klyro</div>
+</footer>
+
+  </div>  <script>
+    // set current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script></body>
+</html>
